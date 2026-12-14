@@ -1,5 +1,5 @@
 name = "owen-converter"
-main = "src/worker.js"
+main = "Src/worker.js"
 compatibility_date = "2026-12-14"
 
 [assets]
